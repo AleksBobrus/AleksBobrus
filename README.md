@@ -23,7 +23,7 @@ Here are some ideas to get you started:
 
 📌 **My Projects** (pinned below)
 - [Survey Form](https://aleksbobrus.github.io/survey-form/) – adaptive form with validation (HTML/CSS)
-- [Telegram Bot]() – Python bot with API integration
+- [Telegram Bot](https://t.me/Gestalt_Psycho_Bot) – Python bot with API integration
 - [Text Modifier](https://github.com/AleksBobrus/textModifier) – Java console utility
 
 📫 **How to reach me:**
