@@ -1,8 +1,9 @@
-## Hi there 👋
+## Hi there 👋 I'm Aleksandr
+
+🌱 **Aspiring Frontend Developer** from Siberia  
+Currently diving deep into HTML, CSS, JavaScript (freeCodeCamp), and Java (JavaRush).
 
 <!--
-**AleksBobrus/AleksBobrus** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
 Here are some ideas to get you started:
 
 - 🔭 I’m currently working on ...
@@ -14,3 +15,18 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+🛠️ **Tech Stack**
+- **Languages:** HTML5, CSS3, JavaScript (ES6), Java (Core/OOP), Python (basics)
+- **Tools:** Git & GitHub, VS Code, Figma, Postman
+- **Web:** HTTP, REST API, client-server basics
+
+📌 **My Projects** (pinned below)
+- [Survey Form]() – adaptive form with validation (HTML/CSS)
+- [Telegram Bot]() – Python bot with API integration
+- [Text Modifier]() – Java console utility
+
+📫 **How to reach me:**
+- Email: [aleksandrbobrus@gmail.com]
+- Telegram: [@aleksandr_bobrus] or [https://t.me/aleksandr_bobrus]
+  
