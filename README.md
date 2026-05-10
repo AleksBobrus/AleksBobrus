@@ -22,9 +22,9 @@ Here are some ideas to get you started:
 - **Web:** HTTP, REST API, client-server basics
 
 📌 **My Projects** (pinned below)
-- [Survey Form]() – adaptive form with validation (HTML/CSS)
+- [Survey Form](https://aleksbobrus.github.io/survey-form/) – adaptive form with validation (HTML/CSS)
 - [Telegram Bot]() – Python bot with API integration
-- [Text Modifier]() – Java console utility
+- [Text Modifier](https://github.com/AleksBobrus/textModifier) – Java console utility
 
 📫 **How to reach me:**
 - Email: [aleksandrbobrus@gmail.com]
