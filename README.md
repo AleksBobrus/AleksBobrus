@@ -17,7 +17,7 @@ Here are some ideas to get you started:
 -->
 
 🛠️ **Tech Stack**
-- **Languages:** HTML5, CSS3, JavaScript (ES6), Java (Core/OOP), Python (basics)
+- **Languages:** HTML5, CSS3, JavaScript (basics), Java (Core/OOP), Go(basics), Python (basics)
 - **Tools:** Git & GitHub, VS Code, Figma, Postman
 - **Web:** HTTP, REST API, client-server basics
 
