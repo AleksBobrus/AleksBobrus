@@ -28,6 +28,6 @@ Here are some ideas to get you started:
 - [Text Modifier](https://github.com/AleksBobrus/textModifier) – Java console utility
 
 📫 **How to reach me:**
-- Email: [aleksandrbobrus@gmail.com]
-- Telegram: [@aleksandr_bobrus] or [https://t.me/aleksandr_bobrus]
+- Email: [aleksandrbobrus@gmail.com](mailto:aleksandrbobrus@gmail.com) 
+- Telegram: [![Telegram](https://img.shields.io/badge/Telegram-@aleksandr_bobrus-blue?style=flat&logo=telegram)](https://t.me/aleksandr_bobrus)
   
