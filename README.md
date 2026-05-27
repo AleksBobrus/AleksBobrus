@@ -1,23 +1,12 @@
-## Hi there 👋 I'm Aleksandr
+## 👋 Hi there, I'm Aleksandr
 
 🌱 **Aspiring Frontend Developer** from Siberia  
-Currently diving deep into HTML, CSS, JavaScript (freeCodeCamp), and Java (JavaRush).
+Building projects with HTML, CSS, and JavaScript — learning by doing on freeCodeCamp.
+Exploring Python and Java to understand the full stack.
 
-<!--
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
 
 🛠️ **Tech Stack**
-- **Languages:** HTML5, CSS3, JavaScript (basics), Java (Core/OOP), Go(basics), Python (basics)
+- **Languages:** HTML5, CSS3, JavaScript (basics), Java (Core/OOP), Python (basics)
 - **Tools:** Git & GitHub, VS Code, Figma, Postman
 - **Web:** HTTP, REST API, client-server basics
 
