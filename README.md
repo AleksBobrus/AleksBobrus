@@ -24,7 +24,7 @@ Here are some ideas to get you started:
 📌 **My Projects** (pinned below)
 - [Survey Form](https://aleksbobrus.github.io/survey-form/) – adaptive form with validation (HTML/CSS)
 - [Random Background Color](https://aleksbobrus.github.io/random-background-color/) – interactive color generator (HTML/CSS/JS)
-- [Telegram Bot](https://t.me/Gestalt_Psycho_Bot) – Python bot with API integration
+- [GestaltPsychoBot](https://github.com/AleksBobrus/GestaltPsychoBot) – Telegram-бот психологической поддержки с ИИ (Python, Aiogram, OpenAI)
 - [Text Modifier](https://github.com/AleksBobrus/textModifier) – Java console utility
 
 📫 **How to reach me:**
